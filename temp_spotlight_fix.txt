@@ -1,0 +1,31 @@
+              {/* Siswa Teratas */}
+              <div className="frame-427319439-N7Qrh9 frame-427319439">
+                <div className="frame-427319440-Sdmg7J frame-427319440">
+                  <img className="vuesaxoutlinetrend-up-bcok5b" src="https://cdn.animaapp.com/projects/68ff6225a5f658a181a0e966/releases/692122f690818c362423c0a7/img/vuesax-outline-trend-up-1.svg" alt="vuesax/outline/trend-up" />
+                  <div className="siswa-teratas-bcok5b">Siswa Teratas</div>
+                </div>
+              </div>
+              
+              {/* Top Students - Card Format (tidak pakai podium) */}
+              {topStudents.slice(0, 2).map((student, index) => (
+                <div key={student.id} className={`card-permormer-${index === 0 ? 'N7Qrh9' : '9KiqYx'} card-permormer`}>
+                  <div className={`card-permormer-${index === 0 ? 'axOAMB' : 'MvRd0e'} card-permormer`}>
+                    <div className="frame-427319196">
+                      <div className="ahmad-ridwan worksans-semi-bold-black-20px">{student.name}</div>
+                      <div className="frame-427319444">
+                        <div className="xii-ipa-1 worksans-normal-black-12px">{student.class_name}</div>
+                        <div className="text_label worksans-normal-black-12px">•</div>
+                        <div className="frame-427319441">
+                          <div className="x1250 worksans-normal-black-12px">{student.points}</div>
+                          <div className="xp worksans-normal-black-12px">Xp</div>
+                        </div>
+                      </div>
+                      <div className="frame-427319445">
+                        <p className="naik-peringkat-3-minggu-ini worksans-normal-black-12px">
+                          🏆 Top {index + 1} Student
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
